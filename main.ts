@@ -2,10 +2,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry = `Midnight Kitchen — inspired by Black Opium's public notes (30 g, ~20% concentrate)
-Weigh on a 0.01 g scale into a clean glass beaker:
-Vanilla absolute 1.50 g; black coffee CO2 extract 1.20 g; jasmine absolute 0.80 g;
-orange blossom absolute 0.60 g; pear accord (10% in DPG) 0.60 g; patchouli oil 0.60 g;
-cedarwood oil 0.50 g; pink pepper oil 0.20 g. Concentrate = 6.00 g.
+Weigh on a 0.1 g kitchen scale into a clean glass beaker:
+Vanilla absolute 1.4 g; black coffee CO2 extract 1.3 g; jasmine absolute 0.7 g;
+orange blossom absolute 0.6 g; pear accord 0.7 g; patchouli oil 0.5 g;
+cedarwood oil 0.5 g; pink pepper oil 0.3 g. Concentrate = 6.0 g.
 Pear + pink pepper open bright; coffee, jasmine and orange blossom form the heart;
 vanilla, patchouli and cedar give the warm base.
 Stir the concentrate 2 minutes, then add 24.00 g perfumer's alcohol (96% ethanol)
